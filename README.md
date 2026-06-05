@@ -1,59 +1,36 @@
-# Interview-Buddy
-AI Interview Buddy is a full-stack interview preparation platform built with Next.js, TypeScript, Prisma, PostgreSQL, Firebase, and Gemini AI. It offers AI-powered mock interviews, resume ATS analysis, performance feedback, interview history tracking, and a personalized dashboard. 🚀
-# Interview Buddy
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-Interview Buddy is an AI-powered web application designed to help students and job seekers improve their interview skills and optimize their resumes.
+## Getting Started
 
-The platform provides realistic AI-generated interview questions, evaluates candidate responses, tracks interview performance, and analyzes resumes against Applicant Tracking System (ATS) standards.
+First, run the development server:
 
-## Features
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
+```
 
-* AI-powered interview question generation
-* Technical and HR interview practice
-* Real-time answer evaluation and feedback
-* ATS-based resume analysis
-* Resume keyword matching and suggestions
-* User authentication with Firebase
-* Dashboard with interview history and performance analytics
-* Responsive and modern user interface
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## Technology Stack
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-### Frontend
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-* Next.js
-* React.js
-* TypeScript
-* Tailwind CSS
-* Framer Motion
+## Learn More
 
-### Backend
+To learn more about Next.js, take a look at the following resources:
 
-* Next.js API Routes
-* Node.js
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
-### Database
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
-* PostgreSQL
-* Prisma ORM
+## Deploy on Vercel
 
-### Authentication
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
-* Firebase Authentication
-
-### Artificial Intelligence
-
-* Google Gemini AI
-
-## Project Objective
-
-The objective of Interview Buddy is to provide an intelligent and accessible platform that helps users prepare for interviews, improve communication skills, and increase resume selection chances through AI-driven insights and feedback.
-
-## Developed By
-
-* Ashish Prajapat (0862IT231003)
-* Mansi Gehlod (0862IT231008)
-
-B.Tech Information Technology
-
-Malwa Institute of Science & Technology, Indore
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.

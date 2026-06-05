@@ -1,0 +1,70 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String      @id @default(cuid())
+  firebaseUid  String      @unique
+  email        String      @unique
+  name         String?
+  profileImage String?
+  createdAt    DateTime    @default(now())
+  interviews   Interview[]
+  resumes      Resume[]
+}
+
+model Resume {
+  id         String     @id @default(cuid())
+  userId     String
+  fileUrl    String?
+  parsedText String
+  createdAt  DateTime   @default(now())
+  atsReport  ATSReport?
+  user       User       @relation(fields: [userId], references: [id])
+}
+
+model ATSReport {
+  id              String @id @default(cuid())
+  resumeId        String @unique
+  score           Int
+  matchedKeywords String
+  missingKeywords String
+  suggestions     String
+  resume          Resume @relation(fields: [resumeId], references: [id])
+}
+
+model Interview {
+  id         String             @id @default(cuid())
+  userId     String
+  role       String
+  difficulty String
+  type       String?
+  createdAt  DateTime           @default(now())
+  feedback   Feedback?
+  user       User               @relation(fields: [userId], references: [id])
+  messages   InterviewMessage[]
+}
+
+model InterviewMessage {
+  id          String    @id @default(cuid())
+  interviewId String
+  sender      String
+  message     String
+  createdAt   DateTime  @default(now())
+  interview   Interview @relation(fields: [interviewId], references: [id])
+}
+
+model Feedback {
+  id            String    @id @default(cuid())
+  interviewId   String    @unique
+  score         Int
+  strengths     String
+  weaknesses    String
+  finalFeedback String
+  interview     Interview @relation(fields: [interviewId], references: [id])
+}
